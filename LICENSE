@@ -1,0 +1,75 @@
+CUSTOM PROJECT LICENSE
+Version 1.0
+
+Copyright (c) 2026 Yahor Anatolevich Fedasenka (egorf710)
+
+Project: LocalAI Offline Deploy Docker
+Repository: https://github.com/egorf710/LocalAI-Offline-Deploy-Docker
+
+The Russian translation of this license is provided in LICENSE_RU.txt.
+In case of any discrepancy or inconsistency, the English version shall prevail.
+
+============================================================
+
+1. PERMISSION TO USE
+
+Permission is hereby granted to any person obtaining a copy of this project to use, reproduce, modify, adapt, and distribute the project, in whole or in part, for any purpose, including commercial and non-commercial purposes.
+
+This permission includes personal use, business use, private use, educational use, and integration into other projects.
+
+2. ATTRIBUTION REQUIREMENT
+
+Any use, redistribution, publication, or distribution of this project or derivative works must retain clear and visible attribution to the original author:
+
+Original author: Yahor Anatolevich Fedasenka (egorf710)
+Original project: LocalAI Offline Deploy Docker
+Repository: https://github.com/egorf710/LocalAI-Offline-Deploy-Docker
+
+The original copyright notice and this license must be preserved in all redistributed copies or substantial portions of the project.
+
+3. RESTRICTION ON RESALE OF THE ORIGINAL PROJECT
+
+You may not sell, sublicense for a fee, or otherwise commercially redistribute the original, unmodified version of this project as a standalone product.
+
+You may not present the original, unmodified project as your own work or claim to be its original author.
+
+This restriction does not prohibit commercial use of the unmodified project, including using it in a business, providing services based on it, or using it internally within an organization.
+
+4. MODIFICATIONS AND DERIVATIVE WORKS
+
+You are permitted to modify, adapt, improve, and create derivative works based on this project.
+
+You may distribute and commercially sell modified versions or derivative works, provided that:
+
+- The original author, Yahor Anatolevich Fedasenka (egorf710), is clearly credited.
+- The original project is identified as the basis of the derivative work.
+- Your modifications are clearly described or otherwise distinguishable from the original version.
+- You do not claim authorship of the original, unmodified portions of the project.
+
+5. NO FALSE CLAIMS OF ORIGINAL AUTHORSHIP
+
+You may not remove or alter original copyright notices in order to misrepresent the authorship of the original project.
+
+You may identify yourself as the author of your own modifications, but you must continue to acknowledge the original author.
+
+6. DISCLAIMER OF WARRANTY
+
+THIS PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT.
+
+IN NO EVENT SHALL THE ORIGINAL AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THIS PROJECT, TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW.
+
+7. THIRD-PARTY COMPONENTS
+
+This license applies only to original materials created for this project.
+
+Third-party software, libraries, Docker images, models, and other externally sourced components remain subject to their own licenses and terms of use.
+
+Nothing in this license grants rights to third-party materials beyond those permitted by their respective licenses.
+
+8. TERMINATION
+
+Any violation of the conditions of this license automatically terminates the permissions granted under it, subject to applicable law.
+
+============================================================
+
+END OF LICENSE

@@ -95,6 +95,12 @@ Replace `model name` with another model identifier if needed. The identifier in 
 
 7. Save both files. Restart the application containers using `====STOP====.bat` and then `====START====.bat` so the configuration is reloaded.
 
+### 6. License
+
+This project is distributed under a custom license.
+
+- [English License](LICENSE)
+
 ---
 
 ## РУССКАЯ ВЕРСИЯ
@@ -194,4 +200,8 @@ endpoints:
 
 7. Сохраните оба файла. Перезапустите контейнеры приложения: выполните `====STOP====.bat`, а затем `====START====.bat`, чтобы конфигурация перечиталась.
 
----
+### 6. Лицензия
+
+Проект распространяется на условиях собственной лицензии.
+
+- [Лицензия на русском языке](LICENSE_RU.txt)
