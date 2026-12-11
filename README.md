@@ -95,7 +95,22 @@ Replace `model name` with another model identifier if needed. The identifier in 
 
 7. Save both files. Restart the application containers using `====STOP====.bat` and then `====START====.bat` so the configuration is reloaded.
 
-### 6. License
+### 6. Configuring Docker memory (Windows / WSL 2)
+
+To allow Docker Desktop to use up to the full amount of installed physical RAM when it runs with the WSL 2 engine, run the following file from the project root:
+
+`====DOCKER-MEMORY====.bat`
+
+The batch file launches the PowerShell script `setup/скрипт.ps1`. The script detects the installed RAM and updates `%UserProfile%\\.wslconfig`, setting the WSL 2 `memory` limit to that amount (rounded down to whole GB).
+
+**Important:**
+- The setting is an upper memory limit; it does not reserve or immediately allocate all RAM.
+- The limit is shared by the WSL 2 virtual machine and all WSL 2 distributions, not Docker alone.
+- This configuration applies to Docker Desktop when it uses the WSL 2 engine. Docker Desktop using Hyper-V or Docker VMM has separate resource settings.
+- The script creates a timestamped backup before changing an existing `.wslconfig`.
+- Applying the change requires restarting WSL. If you confirm the prompt, `wsl --shutdown` will stop WSL and running Docker containers. Start Docker Desktop again afterwards.
+
+### 7. License
 
 This project is distributed under a custom license.
 
@@ -200,7 +215,22 @@ endpoints:
 
 7. Сохраните оба файла. Перезапустите контейнеры приложения: выполните `====STOP====.bat`, а затем `====START====.bat`, чтобы конфигурация перечиталась.
 
-### 6. Лицензия
+### 7. Настройка оперативной памяти Docker (Windows / WSL 2)
+
+Чтобы разрешить Docker Desktop использовать до всего объёма установленной оперативной памяти при работе через движок WSL 2, запустите из корневой папки проекта:
+
+`====DOCKER-RAM====.bat`
+
+BAT-файл запускает PowerShell-скрипт `setup/dockerram.ps1`. Скрипт определяет общий объём установленной ОЗУ и обновляет файл `%UserProfile%\\.wslconfig`, устанавливая параметр `memory` для WSL 2 в соответствии с этим объёмом (значение округляется вниз до целого количества ГБ).
+
+**ВАЖНО:**
+- Указанное значение является верхним лимитом памяти, а не постоянным резервированием или немедленным выделением всей ОЗУ.
+- Лимит распространяется на виртуальную машину WSL 2 и все дистрибутивы WSL 2, а не только на Docker.
+- Настройка применяется к Docker Desktop, если он использует движок WSL 2. Для Docker Desktop с Hyper-V или Docker VMM используются отдельные настройки ресурсов.
+- Перед изменением существующего `.wslconfig` скрипт создаёт резервную копию с датой и временем.
+- Для применения настроек требуется перезапуск WSL. Если подтвердить запрос скрипта, команда `wsl --shutdown` остановит WSL и работающие Docker-контейнеры. После этого снова запустите Docker Desktop.
+
+### 8. Лицензия
 
 Проект распространяется на условиях собственной лицензии.
 
